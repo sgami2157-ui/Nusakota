@@ -230,8 +230,8 @@ export class CityScene extends Phaser.Scene {
       this.textures.addCanvas(key, canvas);
     };
 
-    createGrad(SKY_TEXTURE_DAY, '#dceaf3', '#c7dfed', '#b0d1e6');
-    createGrad(SKY_TEXTURE_NIGHT, '#0f172a', '#16243d', '#1e3252');
+    createGrad(SKY_TEXTURE_DAY, '#d4f0fb', '#a9dcef', '#74bcdc');
+    createGrad(SKY_TEXTURE_NIGHT, '#0b1026', '#152350', '#24386b');
   }
 
   private drawStars(width: number, height: number): void {
