@@ -1,0 +1,6 @@
+{
+  "name": "NusaKota",
+  "description": "Game simulasi membangun kota isometrik 2D berbasis web dengan sistem zona, utilitas listrik dan air, lalu lintas otomatis, siklus siang malam, dan penyimpanan otomatis lokal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
